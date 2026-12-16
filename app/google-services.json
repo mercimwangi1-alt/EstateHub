@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420835416825",
+    "project_id": "estatehub-ab35f",
+    "storage_bucket": "estatehub-ab35f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420835416825:android:f71a17c982b704c798e028",
+        "android_client_info": {
+          "package_name": "com.mercy.estatehub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOfs4ad-WrSQAfHSWCY1zycu_fYuFzUsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
